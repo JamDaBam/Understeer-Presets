@@ -61,7 +61,7 @@
       }
     },
     {
-      "id": "beamng-beamng-allrounder",
+      "id": "beamng-allrounder",
       "meta": {
         "author": "JamDaBam",
         "game": "BeamNG",
@@ -71,7 +71,7 @@
       },
       "preset": {
         "understeer_preset": 1,
-        "name": "BeamNG - Allrounder",
+        "name": "Allrounder",
         "values": {
           "SEN": 900,
           "FF": 50,
